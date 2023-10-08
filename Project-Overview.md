@@ -27,6 +27,7 @@ N/A
 # Source Code Organization
 
 Yocto Repository: https://github.com/cu-ecen-aeld/final-project-kelanige
+
 Kernel Module Repository: https://github.com/kelanige/rpi-gpio-kernel-module
 
 # Schedule Page
