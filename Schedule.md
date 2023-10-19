@@ -12,7 +12,7 @@
 Sprint 1 | ✔️ | Kelan | Yocto Environment Setup |
 Sprint 1 | ✔️ | Kelan | Kernel Module Layer |
 Sprint 1 | ✔️ | Kelan | Kernel Module Minimal Implementation |
-Sprint 2 | ➕ | Kelan | Digital Pin IO Functionality|
-Sprint 2 | ❌ | Kelan | Update Kernel build with module |
+Sprint 2 | ✔️ | Kelan | Digital Pin IO Functionality|
+Sprint 2 | ✔️ | Kelan | Update Kernel build with module |
 Sprint 3 | ❌ | Kelan | Quantized Pin IO Functionality |
 Sprint 3 | ❌ | Kelan | Update Kernel build with module |
