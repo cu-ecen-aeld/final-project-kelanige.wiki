@@ -32,3 +32,6 @@ Kernel Module Repository: https://github.com/kelanige/rpi-gpio-kernel-module
 
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-kelanige/wiki/Schedule)
+
+# Video Overview
+[Kelan](https://github.com/cu-ecen-aeld/final-project-kelanige/wiki/Kelan-Final-Project-Video)
