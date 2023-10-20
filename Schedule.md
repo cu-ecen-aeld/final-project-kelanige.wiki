@@ -16,3 +16,4 @@ Sprint 2 | ✔️ | Kelan | Digital Pin IO Functionality|
 Sprint 2 | ✔️ | Kelan | Update Kernel build with module |
 Sprint 3 | ✔️ | Kelan | Cleanup code and productionize |
 Sprint 3 | ✔️ | Kelan | Update Kernel build with module |
+Sprint 3 | ✔️ | Kelan | Record demo video |
